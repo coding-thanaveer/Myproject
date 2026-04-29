@@ -1,0 +1,162 @@
+
+header{
+    position: sticky;
+    top: 0;
+    z-index: 2;
+}
+.logo{
+    height: 120px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+.left{
+    display: flex;
+    align-items:center;
+    justify-content: space-between;
+    gap: 15px;
+}
+.right{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    padding-bottom: 20px;
+    gap:10px;
+    margin-top: 10px;
+    margin-left: 50px;
+}
+.right input{
+    border: 2px solid white;
+    border-radius: 10px;
+    padding: 5px 10px;
+    width: 300px;
+    border-color: #FE9EC7;
+}
+.logo img{
+    height: 90px;
+    width: 100px;
+    margin-left: 20px;
+}
+header button{
+    background-color: white;
+    border: 2px solid ;
+    border-radius: 10px;  
+}
+.cart img{
+    height: 60px;
+    width:50px;
+    position: relative;
+    right: -500px;
+}
+main{
+    background: linear-gradient(white,pink 10%,white);
+    margin-top: -30px;
+}
+ul{
+    margin-top: 50px;
+    display:flex;
+    justify-content: space-evenly;
+    align-items: center;
+    list-style: none;
+}
+li{
+     padding: 10px 10px; 
+     font-weight: bolder;
+     font-size:20px;
+     font-family: 'Rubik Wet Paint' ,'system-ui';
+
+}
+header{
+    background: linear-gradient(#FE9EC7, white );
+    background: radial-gradient(at center,#FE9EC7, white);
+    padding-top: 10px;
+    height: 220px;
+    width: auto;
+}
+a{
+    text-decoration: none; 
+    color: brown;
+}
+
+h3{
+    text-align: center;
+    font-size: 40px;
+    font-family: 'Lucida Handwriting',cursive;
+}
+h4{
+    font-size:25px;
+    display: inline;
+}
+.roww{
+ 
+  display: flex;
+  flex-direction: row;
+  flex-wrap:wrap;
+  justify-content: space-evenly;
+}
+.co{
+    height: 440px;
+    width: 400px;
+    border: 5px solid lightpink;
+    border-radius: 20px;
+    padding: 20px;
+    margin-bottom:25px; 
+    background-color: lightpink;
+    box-shadow: 7px 7px 10px darkslategrey;
+}
+.co:hover{
+    transform: scale(1.03);
+}
+.roww img{
+    height: 370px;
+    width: 400px;
+}
+.aboutus{
+    display: flex;
+    padding: 20px;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.contact h3,p{
+    text-align: center;
+    font-size: 30px;
+}
+.copy{
+    font-size: 20px;
+}
+body{
+    background-color: ;
+}
+section button{
+    margin-top: 5px;
+    margin-bottom: 5px;
+    margin-left: 150px;
+    padding: 10px 20px;
+    background-color: white;
+    border: 2px solid white;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+section button:hover{
+    background-color: whitesmoke;
+    transform: scale(1.1);
+}
+
+footer{
+    background: linear-gradient(lightpink);
+    margin-top: -30px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+} 
+
+
+/* old css */
+
